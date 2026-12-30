@@ -49,7 +49,7 @@ public class Docx
             result = Kind3(tables);
         }
         
-        document.Close();
+        document.Dispose();
 
         foreach (var part in result)
         {

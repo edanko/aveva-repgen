@@ -77,7 +77,7 @@ public static class ExcelHelper
         worksheetPart.Worksheet.Append(columns);
         worksheetPart.Worksheet.Append(sheetData);
 
-        spreadsheetDocument.Close();
+        spreadsheetDocument.Dispose();
     }
 
     private static Columns AutoSize(SheetData sheetData)
